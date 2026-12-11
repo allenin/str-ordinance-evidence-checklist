@@ -27,7 +27,7 @@ Your ordinance, your procurement rules and your city or county attorney set the 
 
 ## About
 
-Published by [AllenIn](https://allenin.com), a short-term rental compliance service for cities and counties. AllenIn is a small, senior team working with AI agents. It is new and has no municipal client references yet. Questions: support@allenin.com.
+Published by [AllenIn](https://allenin.com), a short-term rental compliance service for cities and counties. AllenIn is a small, senior team working with AI agents. Questions: support@allenin.com.
 
 ## License
 
